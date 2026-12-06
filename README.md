@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Standing Fleet](./practice/spark/the-standing-fleet) | Spark | Easy | 2026-10-09 |
 | [The Roads In](./practice/spark/the-roads-in) | Spark | Easy | 2026-10-09 |
 | [The Quiet Drain](./practice/spark/the-quiet-drain) | Spark | Easy | 2026-10-09 |
-| [The Loudest Signals](./practice/spark/the-loudest-signals) | Spark | Easy | 2026-10-09 |
+| [The Loudest Signals](./practice/spark/the-loudest-signals) | Spark | Medium | 2026-10-09 |
 | [The Apprentices Still in the Forge](./practice/spark/the-apprentices-still-in-the-forge) | Spark | Easy | 2026-10-09 |
 | [Service Roll Call](./practice/spark/service-roll-call) | Spark | Easy | 2026-10-09 |
 | [Recurring Error Types](./practice/spark/recurring-error-types) | Spark | Easy | 2026-10-09 |
