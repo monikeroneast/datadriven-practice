@@ -2,7 +2,7 @@
 
 *Big-budget campaigns from last year.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/high_spend_year_1_campaigns)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/high_spend_year_1_campaigns)
 
 ## How it went
 
