@@ -2,7 +2,7 @@
 
 *Kubernetes has favorites. Some namespaces carry more weight.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/heavy_namespaces)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/heavy_namespaces)
 
 ## How it went
 
