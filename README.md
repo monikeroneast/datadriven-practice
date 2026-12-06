@@ -61,7 +61,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-09-02 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-09-02 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-09-02 |
-| [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Easy | 2026-09-02 |
+| [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-09-02 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-09-02 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-09-02 |
 | [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-09-02 |
