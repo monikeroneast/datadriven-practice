@@ -2,7 +2,7 @@
 
 *Not every screen earns the build. Find the ones that do.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/prime_real_estate)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/prime_real_estate)
 
 ## How it went
 
