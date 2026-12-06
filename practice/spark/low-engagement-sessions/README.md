@@ -2,7 +2,7 @@
 
 *Users whose average session duration is below the engagement threshold*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/low_engagement_sessions)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/low_engagement_sessions)
 
 ## How it went
 
