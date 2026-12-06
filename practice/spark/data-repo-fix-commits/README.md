@@ -2,7 +2,7 @@
 
 *How many commits start with 'fix'?*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/data_repo_fix_commits)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/data_repo_fix_commits)
 
 ## How it went
 
