@@ -4,4 +4,4 @@ def detect_outliers(values: list, k: float) -> list:
   for i in range(len(values)):
     if values[i] > k*m:
       idx.append(i)
-  return idx
+  return sorted(idx)
