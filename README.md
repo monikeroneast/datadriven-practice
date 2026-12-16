@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Group Average](./practice/python/group-average) | Python | Easy | 2026-12-16 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-12-16 |
 | [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-12-16 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-12-16 |
