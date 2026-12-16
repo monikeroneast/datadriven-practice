@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-12-16 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-12-16 |
 | [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-12-16 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-12-16 |
