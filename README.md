@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-16 |
 | [Health Checks per Service](./practice/sql/health-checks-per-service) | SQL | Easy | 2026-12-16 |
 | [Transaction Timeline](./practice/sql/transaction-timeline) | SQL | Easy | 2026-12-16 |
 | [The Type Sorter](./practice/python/the-type-sorter) | Python | Easy | 2026-12-14 |
