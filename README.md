@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-12-16 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-12-16 |
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-12-16 |
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-12-16 |
