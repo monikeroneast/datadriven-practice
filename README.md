@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-12-19 |
 | [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-12-19 |
 | [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-12-19 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-19 |
