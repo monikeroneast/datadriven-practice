@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-12-19 |
 | [Auth Service Health Checks](./practice/sql/auth-service-health-checks) | SQL | Easy | 2026-12-19 |
 | [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-12-19 |
 | [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-12-19 |
