@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-12-19 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-19 |
 | [Group Average](./practice/python/group-average) | Python | Easy | 2026-12-16 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-12-16 |
