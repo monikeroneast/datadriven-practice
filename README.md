@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-12-19 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-12-19 |
 | [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-12-19 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-12-19 |
