@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-12-19 |
 | [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-12-19 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-12-19 |
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-12-19 |
