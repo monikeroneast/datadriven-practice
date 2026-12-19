@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [US-East KV Store Entries](./practice/sql/us-east-kv-store-entries) | SQL | Easy | 2026-12-19 |
 | [The Tiebreaker](./practice/sql/the-tiebreaker) | SQL | Easy | 2026-12-19 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-12-19 |
 | [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-12-19 |
