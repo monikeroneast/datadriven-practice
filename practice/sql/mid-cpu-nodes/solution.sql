@@ -6,4 +6,5 @@ SELECT node_id,
        mem_pct,
        status
 FROM infra_nodes
-WHERE cpu_pct >= 40 AND cpu_pct <= 80;
+WHERE cpu_pct BETWEEN 40 AND 80;
+  -- cpu_pct >= 40 AND cpu_pct <= 80; --
