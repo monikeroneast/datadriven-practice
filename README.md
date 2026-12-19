@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-12-19 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-12-19 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-12-19 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-12-19 |
