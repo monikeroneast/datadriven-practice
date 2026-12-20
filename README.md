@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-20 |
 | [Average Latency by Status](./practice/spark/average-latency-by-status) | Spark | Easy | 2026-12-20 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-12-20 |
 | [Average Build Duration by Repo](./practice/spark/average-build-duration-by-repo) | Spark | Easy | 2026-12-20 |
