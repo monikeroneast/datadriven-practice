@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Highest Latency Endpoints](./practice/sql/highest-latency-endpoints) | SQL | Easy | 2026-12-20 |
 | [Higher Performing Variant](./practice/spark/higher-performing-variant) | Spark | Easy | 2026-12-20 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-12-20 |
 | [First Build per Repository](./practice/spark/first-build-per-repository) | Spark | Easy | 2026-12-20 |
