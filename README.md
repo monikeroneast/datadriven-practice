@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Build Duration by Repo](./practice/spark/average-build-duration-by-repo) | Spark | Easy | 2026-12-20 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-12-20 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-12-20 |
 | [Node Summary Per Region](./practice/sql/node-summary-per-region) | SQL | Easy | 2026-12-20 |
