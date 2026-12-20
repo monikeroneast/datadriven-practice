@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-12-20 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-12-20 |
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-12-20 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-12-20 |
