@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Node Summary Per Region](./practice/sql/node-summary-per-region) | SQL | Easy | 2026-12-20 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-12-20 |
 | [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-12-20 |
 | [Recurring Error Types](./practice/sql/recurring-error-types) | SQL | Easy | 2026-12-20 |
