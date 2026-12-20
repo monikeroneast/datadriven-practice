@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Department Spend Difference](./practice/spark/department-spend-difference) | Spark | Easy | 2026-12-20 |
 | [Department Spend Difference](./practice/sql/department-spend-difference) | SQL | Easy | 2026-12-20 |
 | [Last Seen](./practice/spark/last-seen) | Spark | Easy | 2026-12-20 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-12-20 |
