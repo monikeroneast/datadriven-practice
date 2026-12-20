@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Last Seen](./practice/spark/last-seen) | Spark | Easy | 2026-12-20 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-12-20 |
 | [Highest Latency Endpoints](./practice/spark/highest-latency-endpoints) | Spark | Easy | 2026-12-20 |
 | [Highest Latency Endpoints](./practice/sql/highest-latency-endpoints) | SQL | Easy | 2026-12-20 |
