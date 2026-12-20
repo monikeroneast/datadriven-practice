@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-12-20 |
 | [Unique Stream Topics](./practice/sql/unique-stream-topics) | SQL | Easy | 2026-12-20 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-12-20 |
 | [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-12-20 |
