@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-20 |
 | [Average Node Utilization](./practice/spark/average-node-utilization) | Spark | Easy | 2026-12-20 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-20 |
 | [Average Latency by Status](./practice/spark/average-latency-by-status) | Spark | Easy | 2026-12-20 |
