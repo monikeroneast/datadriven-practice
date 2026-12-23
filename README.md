@@ -170,7 +170,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-09-02 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-09-02 |
 | [The Loudest Service](./practice/spark/the-loudest-service) | Spark | Easy | 2026-09-01 |
-| [Data Repo Fix Commits](./practice/spark/data-repo-fix-commits) | Spark | Easy | 2026-09-01 |
+| [The Usual Fixers](./practice/spark/the-usual-fixers) | Spark | Easy | 2026-09-01 |
 | [The Middle Shelf](./practice/spark/the-middle-shelf) | Spark | Easy | 2026-09-01 |
 | [Years in the Cloud](./practice/spark/years-in-the-cloud) | Spark | Easy | 2026-09-01 |
 | [Rehearsal for Disaster](./practice/spark/rehearsal-for-disaster) | Spark | Easy | 2026-09-01 |
