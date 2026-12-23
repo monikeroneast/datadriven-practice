@@ -160,7 +160,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Record Filter](./practice/python/record-filter) | Python | Medium | 2026-09-02 |
 | [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-09-02 |
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-09-02 |
-| [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-09-02 |
+| [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-09-02 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-09-02 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-09-02 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-09-02 |
