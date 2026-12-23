@@ -171,7 +171,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Alert Hotspots by Service and Severity](./practice/spark/alert-hotspots-by-service-and-severity) | Spark | Easy | 2026-09-01 |
 | [Data Repo Fix Commits](./practice/spark/data-repo-fix-commits) | Spark | Easy | 2026-09-01 |
 | [Budget-Friendly Products](./practice/spark/budget-friendly-products) | Spark | Easy | 2026-09-01 |
-| [Annual Cloud Spend Summary](./practice/spark/annual-cloud-spend-summary) | Spark | Easy | 2026-09-01 |
+| [Years in the Cloud](./practice/spark/years-in-the-cloud) | Spark | Easy | 2026-09-01 |
 | [All Infra Regions](./practice/spark/all-infra-regions) | Spark | Easy | 2026-09-01 |
 | [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-08-29 |
 
