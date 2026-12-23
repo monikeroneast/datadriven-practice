@@ -164,7 +164,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-09-02 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-09-02 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-09-02 |
-| [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-09-02 |
+| [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-09-02 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-09-02 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-09-02 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-09-02 |
