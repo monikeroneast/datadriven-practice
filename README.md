@@ -157,7 +157,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-09-12 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-09-02 |
 | [Refused Entry](./practice/python/refused-entry) | Python | Easy | 2026-09-02 |
-| [Record Filter](./practice/python/record-filter) | Python | Medium | 2026-09-02 |
+| [The Whole Wish List](./practice/python/the-whole-wish-list) | Python | Medium | 2026-09-02 |
 | [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-09-02 |
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-09-02 |
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-09-02 |
