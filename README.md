@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-12-20 |
 | [Recurring Error Types](./practice/sql/recurring-error-types) | SQL | Easy | 2026-12-20 |
 | [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-12-20 |
-| [Early 2026 Data Pipelines](./practice/sql/early-year-data-pipelines) | SQL | Easy | 2026-12-20 |
+| [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-12-20 |
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-12-20 |
 | [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-12-20 |
 | [Unique Stream Topics](./practice/sql/unique-stream-topics) | SQL | Easy | 2026-12-20 |
