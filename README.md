@@ -132,7 +132,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-09-29 |
 | [The Bug Spotter](./practice/python/the-bug-spotter) | Python | Easy | 2026-09-29 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-09-29 |
-| [Explode List](./practice/python/explode-list) | Python | Easy | 2026-09-29 |
+| [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-09-29 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-09-29 |
 | [Unique Values](./practice/python/unique-values) | Python | Easy | 2026-09-29 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-09-29 |
