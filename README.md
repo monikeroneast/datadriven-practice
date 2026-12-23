@@ -128,7 +128,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Node Summary Per Region](./practice/spark/node-summary-per-region) | Spark | Easy | 2026-10-09 |
 | [Low-Engagement Sessions](./practice/spark/low-engagement-sessions) | Spark | Easy | 2026-10-09 |
 | [Paid Attention](./practice/spark/paid-attention) | Spark | Medium | 2026-10-09 |
-| [Early 2026 Data Pipelines](./practice/spark/early-year-data-pipelines) | Spark | Easy | 2026-10-09 |
+| [Worse Than Nothing](./practice/spark/worse-than-nothing) | Spark | Easy | 2026-10-09 |
 | [The One to Beat](./practice/python/the-one-to-beat) | Python | Medium | 2026-09-29 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-09-29 |
 | [The Bug Spotter](./practice/python/the-bug-spotter) | Python | Easy | 2026-09-29 |
