@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-12-20 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-12-20 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-12-20 |
-| [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-12-20 |
+| [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-12-20 |
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-12-20 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-12-20 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-19 |
