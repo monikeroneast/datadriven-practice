@@ -165,7 +165,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-09-02 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-09-02 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-09-02 |
-| [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-09-02 |
+| [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-09-02 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-09-02 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-09-02 |
 | [The Loudest Service](./practice/spark/the-loudest-service) | Spark | Easy | 2026-09-01 |
