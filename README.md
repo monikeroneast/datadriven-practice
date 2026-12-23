@@ -91,7 +91,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-12-16 |
 | [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-12-16 |
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-12-16 |
-| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-12-16 |
+| [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-12-16 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-16 |
 | [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Easy | 2026-12-16 |
 | [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-12-16 |
