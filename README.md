@@ -163,7 +163,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-09-02 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-09-02 |
 | [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-09-02 |
-| [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-09-02 |
+| [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-09-02 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-09-02 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-09-02 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-09-02 |
