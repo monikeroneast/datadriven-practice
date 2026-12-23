@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-12-19 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-12-19 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-12-19 |
-| [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-12-19 |
+| [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-12-19 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-12-19 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-12-19 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-19 |
