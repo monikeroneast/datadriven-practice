@@ -155,7 +155,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-12 |
 | [Memory-Heavy Pods](./practice/sql/memory-heavy-pods) | SQL | Easy | 2026-09-12 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-09-02 |
-| [Schema Checker](./practice/python/schema-checker) | Python | Easy | 2026-09-02 |
+| [Refused Entry](./practice/python/refused-entry) | Python | Easy | 2026-09-02 |
 | [Record Filter](./practice/python/record-filter) | Python | Medium | 2026-09-02 |
 | [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-09-02 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-09-02 |
