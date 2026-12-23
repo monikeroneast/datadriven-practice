@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-12-23 |
 | [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Easy | 2026-12-20 |
 | [Department Spend Difference](./practice/spark/department-spend-difference) | Spark | Easy | 2026-12-20 |
 | [Department Spend Difference](./practice/sql/department-spend-difference) | SQL | Easy | 2026-12-20 |
