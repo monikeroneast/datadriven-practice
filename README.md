@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Cloud Cost by Team](./practice/spark/cloud-cost-by-team) | Spark | Easy | 2026-12-20 |
 | [Cloud Cost by Team](./practice/sql/cloud-cost-by-team) | SQL | Easy | 2026-12-20 |
 | [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-12-20 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-12-20 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-20 |
 | [Campaign Revenue Totals](./practice/spark/campaign-revenue-totals) | Spark | Easy | 2026-12-20 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-20 |
 | [Average Node Utilization](./practice/spark/average-node-utilization) | Spark | Easy | 2026-12-20 |
