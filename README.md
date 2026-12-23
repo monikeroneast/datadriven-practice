@@ -147,7 +147,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-09-12 |
 | [Find Deploy Authors](./practice/sql/find-deploy-authors) | SQL | Easy | 2026-09-12 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-09-12 |
-| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-09-12 |
+| [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-09-12 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-09-12 |
 | [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-09-12 |
 | [Content Types by Creator](./practice/sql/content-types-by-creator) | SQL | Easy | 2026-09-12 |
