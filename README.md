@@ -112,7 +112,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-12-14 |
 | [Heavy Namespaces](./practice/spark/heavy-namespaces) | Spark | Easy | 2026-10-29 |
 | [Find Deploy Authors](./practice/spark/find-deploy-authors) | Spark | Easy | 2026-10-29 |
-| [Distinct Product Categories](./practice/spark/distinct-product-categories) | Spark | Easy | 2026-10-29 |
+| [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-10-29 |
 | [Pilot Season](./practice/spark/pilot-season) | Spark | Easy | 2026-10-29 |
 | [Clean Cache CDN Edges](./practice/spark/clean-cache-cdn-edges) | Spark | Easy | 2026-10-29 |
 | [The Code Expander](./practice/python/the-code-expander) | Python | Easy | 2026-10-13 |
