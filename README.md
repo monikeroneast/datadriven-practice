@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-12-20 |
 | [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-12-20 |
 | [The Token Census](./practice/sql/the-token-census) | SQL | Easy | 2026-12-20 |
-| [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-12-20 |
+| [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-12-20 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-12-20 |
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-12-20 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-12-20 |
