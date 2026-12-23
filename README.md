@@ -83,7 +83,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-12-16 |
 | [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-12-16 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-12-16 |
-| [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-12-16 |
+| [All by Themselves](./practice/python/all-by-themselves) | Python | Easy | 2026-12-16 |
 | [The Path Inward](./practice/python/the-path-inward) | Python | Medium | 2026-12-16 |
 | [The Last Known Good](./practice/python/the-last-known-good) | Python | Medium | 2026-12-16 |
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-12-16 |
