@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-12-20 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-20 |
 | [Campaign Revenue Totals](./practice/spark/campaign-revenue-totals) | Spark | Easy | 2026-12-20 |
-| [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-20 |
+| [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-20 |
 | [Average Node Utilization](./practice/spark/average-node-utilization) | Spark | Easy | 2026-12-20 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-20 |
 | [Average Latency by Status](./practice/spark/average-latency-by-status) | Spark | Easy | 2026-12-20 |
