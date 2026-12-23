@@ -56,7 +56,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-12-19 |
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-12-19 |
 | [Low-Byte CDN Responses](./practice/sql/low-byte-cdn-responses) | SQL | Easy | 2026-12-19 |
-| [Disabled Feature Flags](./practice/sql/disabled-feature-flags) | SQL | Easy | 2026-12-19 |
+| [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-12-19 |
 | [Content Duration Snapshot](./practice/sql/content-duration-snapshot) | SQL | Easy | 2026-12-19 |
 | [Compute Nodes in Key Regions](./practice/sql/compute-nodes-in-key-regions) | SQL | Easy | 2026-12-19 |
 | [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-12-19 |
