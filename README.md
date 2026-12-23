@@ -173,7 +173,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Budget-Friendly Products](./practice/spark/budget-friendly-products) | Spark | Easy | 2026-09-01 |
 | [Annual Cloud Spend Summary](./practice/spark/annual-cloud-spend-summary) | Spark | Easy | 2026-09-01 |
 | [All Infra Regions](./practice/spark/all-infra-regions) | Spark | Easy | 2026-09-01 |
-| [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-08-29 |
+| [No Familiar Faces](./practice/python/no-familiar-faces) | Python | Medium | 2026-08-29 |
 
 <!-- datadriven:index:end -->
 
