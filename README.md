@@ -81,7 +81,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-19 |
 | [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-12-16 |
 | [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-12-16 |
-| [Char Profile](./practice/python/char-profile) | Python | Easy | 2026-12-16 |
+| [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-12-16 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-12-16 |
 | [Transform Column](./practice/python/transform-column) | Python | Easy | 2026-12-16 |
 | [The Path Inward](./practice/python/the-path-inward) | Python | Medium | 2026-12-16 |
