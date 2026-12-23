@@ -50,7 +50,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-12-20 |
 | [What Fills the Feed](./practice/sql/what-fills-the-feed) | SQL | Easy | 2026-12-20 |
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-12-20 |
-| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-12-19 |
+| [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-19 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-12-19 |
 | [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-12-19 |
 | [User Session Roster](./practice/sql/user-session-roster) | SQL | Easy | 2026-12-19 |
