@@ -140,7 +140,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Row Aggregates](./practice/python/row-aggregates) | Python | Medium | 2026-09-29 |
 | [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-09-29 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-09-29 |
-| [Carrying Forward](./practice/python/carrying-forward) | Python | Easy | 2026-09-29 |
+| [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-09-29 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-09-29 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-09-29 |
 | [The Mirror Test](./practice/python/the-mirror-test) | Python | Medium | 2026-09-29 |
