@@ -76,7 +76,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-12-19 |
 | [The Publishing Audit](./practice/sql/the-publishing-audit) | SQL | Easy | 2026-12-19 |
 | [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-12-19 |
-| [Clicked Ad Impressions](./practice/sql/clicked-ad-impressions) | SQL | Easy | 2026-12-19 |
+| [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-12-19 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-19 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-19 |
 | [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-12-16 |
