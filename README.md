@@ -139,7 +139,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-09-29 |
 | [Value Count](./practice/python/value-count) | Python | Easy | 2026-09-29 |
 | [Row Aggregates](./practice/python/row-aggregates) | Python | Medium | 2026-09-29 |
-| [Null Counter](./practice/python/null-counter) | Python | Medium | 2026-09-29 |
+| [Nothing to Declare](./practice/python/nothing-to-declare) | Python | Medium | 2026-09-29 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-09-29 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-09-29 |
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-09-29 |
