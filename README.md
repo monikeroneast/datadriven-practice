@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-12-20 |
 | [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-12-20 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-12-20 |
-| [Session Logins Dec 13 to 19](./practice/sql/session-logins-dec-13-to-19) | SQL | Easy | 2026-12-20 |
+| [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-12-20 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-12-20 |
 | [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-12-20 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-12-20 |
