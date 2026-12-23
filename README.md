@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Node Summary Per Region](./practice/sql/node-summary-per-region) | SQL | Easy | 2026-12-20 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-12-20 |
 | [The Apprentices Still in the Forge](./practice/sql/the-apprentices-still-in-the-forge) | SQL | Easy | 2026-12-20 |
-| [Recurring Error Types](./practice/sql/recurring-error-types) | SQL | Easy | 2026-12-20 |
+| [Famous Last Errors](./practice/sql/famous-last-errors) | SQL | Easy | 2026-12-20 |
 | [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-12-20 |
 | [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-12-20 |
 | [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-12-20 |
