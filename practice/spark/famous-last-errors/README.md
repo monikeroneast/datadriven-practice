@@ -1,8 +1,8 @@
-# Recurring Error Types
+# Famous Last Errors
 
-*The same errors, recurring.*
+*Payments has used that excuse before*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/recurring_error_types)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/famous_last_errors)
 
 ## How it went
 

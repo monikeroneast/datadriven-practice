@@ -123,7 +123,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Loudest Signals](./practice/spark/the-loudest-signals) | Spark | Medium | 2026-10-09 |
 | [The Apprentices Still in the Forge](./practice/spark/the-apprentices-still-in-the-forge) | Spark | Easy | 2026-10-09 |
 | [Service Roll Call](./practice/spark/service-roll-call) | Spark | Easy | 2026-10-09 |
-| [Recurring Error Types](./practice/spark/recurring-error-types) | Spark | Easy | 2026-10-09 |
+| [Famous Last Errors](./practice/spark/famous-last-errors) | Spark | Easy | 2026-10-09 |
 | [Prime Real Estate](./practice/spark/prime-real-estate) | Spark | Medium | 2026-10-09 |
 | [Node Summary Per Region](./practice/spark/node-summary-per-region) | Spark | Easy | 2026-10-09 |
 | [Low-Engagement Sessions](./practice/spark/low-engagement-sessions) | Spark | Easy | 2026-10-09 |
