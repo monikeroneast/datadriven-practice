@@ -167,7 +167,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-09-02 |
 | [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-09-02 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-09-02 |
-| [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-09-02 |
+| [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-09-02 |
 | [Alert Hotspots by Service and Severity](./practice/spark/alert-hotspots-by-service-and-severity) | Spark | Easy | 2026-09-01 |
 | [Data Repo Fix Commits](./practice/spark/data-repo-fix-commits) | Spark | Easy | 2026-09-01 |
 | [Budget-Friendly Products](./practice/spark/budget-friendly-products) | Spark | Easy | 2026-09-01 |
