@@ -109,7 +109,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-12-14 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-12-14 |
 | [Even Filter](./practice/python/even-filter) | Python | Easy | 2026-12-14 |
-| [Detect Outliers](./practice/python/detect-outliers) | Python | Easy | 2026-12-14 |
+| [Hours of Excess](./practice/python/hours-of-excess) | Python | Easy | 2026-12-14 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-12-14 |
 | [Heavy Namespaces](./practice/spark/heavy-namespaces) | Spark | Easy | 2026-10-29 |
 | [Find Deploy Authors](./practice/spark/find-deploy-authors) | Spark | Easy | 2026-10-29 |
