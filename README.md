@@ -95,7 +95,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Easy | 2026-12-16 |
 | [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-12-16 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-12-16 |
-| [Power Users](./practice/sql/power-users) | SQL | Easy | 2026-12-16 |
+| [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-12-16 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-12-16 |
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-12-16 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-12-16 |
