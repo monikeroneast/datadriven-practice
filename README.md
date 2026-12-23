@@ -149,7 +149,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-09-12 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-09-12 |
 | [The Legacy Hunt](./practice/sql/the-legacy-hunt) | SQL | Medium | 2026-09-12 |
-| [Distinct Product Categories](./practice/sql/distinct-product-categories) | SQL | Easy | 2026-09-12 |
+| [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-09-12 |
 | [Pilot Season](./practice/sql/pilot-season) | SQL | Easy | 2026-09-12 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-09-12 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-09-12 |
