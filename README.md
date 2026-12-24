@@ -126,7 +126,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Famous Last Errors](./practice/spark/famous-last-errors) | Spark | Easy | 2026-10-09 |
 | [Prime Real Estate](./practice/spark/prime-real-estate) | Spark | Medium | 2026-10-09 |
 | [The Namesakes](./practice/spark/the-namesakes) | Spark | Easy | 2026-10-09 |
-| [Low-Engagement Sessions](./practice/spark/low-engagement-sessions) | Spark | Easy | 2026-10-09 |
+| [Leaving So Soon](./practice/spark/leaving-so-soon) | Spark | Easy | 2026-10-09 |
 | [Paid Attention](./practice/spark/paid-attention) | Spark | Medium | 2026-10-09 |
 | [Worse Than Nothing](./practice/spark/worse-than-nothing) | Spark | Easy | 2026-10-09 |
 | [The One to Beat](./practice/python/the-one-to-beat) | Python | Medium | 2026-09-29 |

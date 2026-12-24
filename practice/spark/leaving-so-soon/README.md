@@ -1,8 +1,8 @@
-# Low-Engagement Sessions
+# Leaving So Soon
 
-*Users whose average session duration is below the engagement threshold*
+*The news wants its skimmers back*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/low_engagement_sessions)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/leaving_so_soon)
 
 ## How it went
 
