@@ -86,7 +86,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [All by Themselves](./practice/python/all-by-themselves) | Python | Easy | 2026-12-16 |
 | [The Path Inward](./practice/python/the-path-inward) | Python | Medium | 2026-12-16 |
 | [The Last Known Good](./practice/python/the-last-known-good) | Python | Medium | 2026-12-16 |
-| [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-12-16 |
+| [Search Party](./practice/sql/search-party) | SQL | Easy | 2026-12-16 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-12-16 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-12-16 |
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-12-16 |
