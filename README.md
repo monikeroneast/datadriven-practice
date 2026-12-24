@@ -95,7 +95,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-16 |
 | [Loved or Sold](./practice/sql/loved-or-sold) | SQL | Easy | 2026-12-16 |
 | [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-12-16 |
-| [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-12-16 |
+| [Room for More](./practice/sql/room-for-more) | SQL | Easy | 2026-12-16 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-12-16 |
 | [Battle of the Screens](./practice/sql/battle-of-the-screens) | SQL | Easy | 2026-12-16 |
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-12-16 |
