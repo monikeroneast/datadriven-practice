@@ -1,8 +1,8 @@
-# Average Latency by Status
+# Bad News Travels Slow
 
-*Each status code has its own latency story.*
+*The error message took its time*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/average_latency_by_status)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/bad_news_travels_slow)
 
 ## How it went
 
