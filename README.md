@@ -100,7 +100,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-12-16 |
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-12-16 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-12-16 |
-| [Green Lights on the Order Line](./practice/sql/green-lights-on-the-order-line) | SQL | Easy | 2026-12-16 |
+| [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-12-16 |
 | [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-12-16 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-16 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-12-16 |
