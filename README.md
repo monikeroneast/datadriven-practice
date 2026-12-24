@@ -72,7 +72,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-12-19 |
 | [Before the Maintenance Window](./practice/sql/before-the-maintenance-window) | SQL | Easy | 2026-12-19 |
 | [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-12-19 |
-| [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-12-19 |
+| [Crying Wolf](./practice/sql/crying-wolf) | SQL | Easy | 2026-12-19 |
 | [Before We Buy More](./practice/sql/before-we-buy-more) | SQL | Easy | 2026-12-19 |
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-12-19 |
 | [Rented by the Hour](./practice/sql/rented-by-the-hour) | SQL | Easy | 2026-12-19 |
