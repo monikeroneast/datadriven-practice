@@ -121,7 +121,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Roads In](./practice/spark/the-roads-in) | Spark | Easy | 2026-10-09 |
 | [The Quiet Drain](./practice/spark/the-quiet-drain) | Spark | Hard | 2026-10-09 |
 | [The Loudest Signals](./practice/spark/the-loudest-signals) | Spark | Medium | 2026-10-09 |
-| [The Apprentices Still in the Forge](./practice/spark/the-apprentices-still-in-the-forge) | Spark | Easy | 2026-10-09 |
+| [Working Models](./practice/spark/working-models) | Spark | Easy | 2026-10-09 |
 | [Service Roll Call](./practice/spark/service-roll-call) | Spark | Easy | 2026-10-09 |
 | [Famous Last Errors](./practice/spark/famous-last-errors) | Spark | Easy | 2026-10-09 |
 | [Prime Real Estate](./practice/spark/prime-real-estate) | Spark | Medium | 2026-10-09 |
