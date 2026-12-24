@@ -94,7 +94,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-12-16 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-16 |
 | [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Easy | 2026-12-16 |
-| [Signups by Age Bucket Since April](./practice/sql/signups-by-age-bucket-since-april) | SQL | Easy | 2026-12-16 |
+| [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-12-16 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-12-16 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-12-16 |
 | [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-12-16 |
