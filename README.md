@@ -59,7 +59,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-12-19 |
 | [Going Long](./practice/sql/going-long) | SQL | Easy | 2026-12-19 |
 | [Standing Room Only](./practice/sql/standing-room-only) | SQL | Easy | 2026-12-19 |
-| [Average Search Endpoint Latency](./practice/sql/average-search-endpoint-latency) | SQL | Easy | 2026-12-19 |
+| [Still Searching](./practice/sql/still-searching) | SQL | Easy | 2026-12-19 |
 | [A Faltering Pulse](./practice/sql/a-faltering-pulse) | SQL | Easy | 2026-12-19 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-12-19 |
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-12-19 |
