@@ -135,7 +135,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-09-29 |
 | [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-09-29 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-09-29 |
-| [Unique Values](./practice/python/unique-values) | Python | Easy | 2026-09-29 |
+| [Already Here](./practice/python/already-here) | Python | Easy | 2026-09-29 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-09-29 |
 | [Dead Ringers](./practice/python/dead-ringers) | Python | Easy | 2026-09-29 |
 | [Row Aggregates](./practice/python/row-aggregates) | Python | Medium | 2026-09-29 |
