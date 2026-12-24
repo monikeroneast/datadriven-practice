@@ -145,7 +145,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Last Few](./practice/python/the-last-few) | Python | Easy | 2026-09-29 |
 | [All Told](./practice/python/all-told) | Python | Easy | 2026-09-29 |
 | [There and Back](./practice/python/there-and-back) | Python | Medium | 2026-09-29 |
-| [Heavy Namespaces](./practice/sql/heavy-namespaces) | SQL | Easy | 2026-09-12 |
+| [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-09-12 |
 | [Also Known As](./practice/sql/also-known-as) | SQL | Easy | 2026-09-12 |
 | [Behavioral Range](./practice/sql/behavioral-range) | SQL | Medium | 2026-09-12 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-09-12 |
