@@ -80,7 +80,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-19 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-19 |
 | [Highs and Lows](./practice/python/highs-and-lows) | Python | Easy | 2026-12-16 |
-| [Find Mode](./practice/python/find-mode) | Python | Easy | 2026-12-16 |
+| [Repeat Offender](./practice/python/repeat-offender) | Python | Easy | 2026-12-16 |
 | [Cast of Characters](./practice/python/cast-of-characters) | Python | Easy | 2026-12-16 |
 | [By What They Answer To](./practice/python/by-what-they-answer-to) | Python | Easy | 2026-12-16 |
 | [All by Themselves](./practice/python/all-by-themselves) | Python | Easy | 2026-12-16 |
