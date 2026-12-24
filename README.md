@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Rollback Roulette](./practice/sql/rollback-roulette) | SQL | Easy | 2026-12-20 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-19 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-12-19 |
-| [Top-Ranked Wines by Variety](./practice/sql/top-ranked-wines-by-variety) | SQL | Easy | 2026-12-19 |
+| [Before They Go](./practice/sql/before-they-go) | SQL | Easy | 2026-12-19 |
 | [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-12-19 |
 | [Suspiciously Light](./practice/sql/suspiciously-light) | SQL | Easy | 2026-12-19 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-12-19 |
