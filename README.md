@@ -67,7 +67,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-12-19 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-12-19 |
 | [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-12-19 |
-| [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-12-19 |
+| [Faint Pulse](./practice/sql/faint-pulse) | SQL | Easy | 2026-12-19 |
 | [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-12-19 |
 | [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-12-19 |
 | [Before the Maintenance Window](./practice/sql/before-the-maintenance-window) | SQL | Easy | 2026-12-19 |
