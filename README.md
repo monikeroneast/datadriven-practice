@@ -125,7 +125,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Service Roll Call](./practice/spark/service-roll-call) | Spark | Easy | 2026-10-09 |
 | [Famous Last Errors](./practice/spark/famous-last-errors) | Spark | Easy | 2026-10-09 |
 | [Prime Real Estate](./practice/spark/prime-real-estate) | Spark | Medium | 2026-10-09 |
-| [Node Summary Per Region](./practice/spark/node-summary-per-region) | Spark | Easy | 2026-10-09 |
+| [The Namesakes](./practice/spark/the-namesakes) | Spark | Easy | 2026-10-09 |
 | [Low-Engagement Sessions](./practice/spark/low-engagement-sessions) | Spark | Easy | 2026-10-09 |
 | [Paid Attention](./practice/spark/paid-attention) | Spark | Medium | 2026-10-09 |
 | [Worse Than Nothing](./practice/spark/worse-than-nothing) | Spark | Easy | 2026-10-09 |
