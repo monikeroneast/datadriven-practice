@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Split Decision](./practice/sql/split-decision) | SQL | Easy | 2026-12-20 |
 | [First Build per Repository](./practice/spark/first-build-per-repository) | Spark | Easy | 2026-12-20 |
 | [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-12-20 |
-| [Cloud Cost by Team](./practice/spark/cloud-cost-by-team) | Spark | Easy | 2026-12-20 |
+| [Under Another Name](./practice/spark/under-another-name) | Spark | Easy | 2026-12-20 |
 | [Under Another Name](./practice/sql/under-another-name) | SQL | Easy | 2026-12-20 |
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-12-20 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-20 |
