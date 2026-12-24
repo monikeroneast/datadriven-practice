@@ -162,7 +162,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-09-02 |
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-09-02 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-09-02 |
-| [Regional Footprint](./practice/sql/regional-footprint) | SQL | Easy | 2026-09-02 |
+| [The Eastern Fleet](./practice/sql/the-eastern-fleet) | SQL | Easy | 2026-09-02 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-09-02 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-09-02 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-09-02 |
