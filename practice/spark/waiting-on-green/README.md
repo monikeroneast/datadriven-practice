@@ -1,8 +1,8 @@
-# Average Build Duration by Repo
+# Waiting on Green
 
-*Some repos build fast. Others don't.*
+*Some repo is eating our afternoons*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/average_build_duration_by_repo)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/waiting_on_green)
 
 ## How it went
 

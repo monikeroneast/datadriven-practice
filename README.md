@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-12-20 |
 | [Bad News Travels Slow](./practice/spark/bad-news-travels-slow) | Spark | Easy | 2026-12-20 |
 | [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-12-20 |
-| [Average Build Duration by Repo](./practice/spark/average-build-duration-by-repo) | Spark | Easy | 2026-12-20 |
+| [Waiting on Green](./practice/spark/waiting-on-green) | Spark | Easy | 2026-12-20 |
 | [Waiting on Green](./practice/sql/waiting-on-green) | SQL | Easy | 2026-12-20 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-12-20 |
 | [The Namesakes](./practice/sql/the-namesakes) | SQL | Easy | 2026-12-20 |
