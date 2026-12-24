@@ -89,7 +89,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Search Endpoint Status Distribution](./practice/sql/search-endpoint-status-distribution) | SQL | Easy | 2026-12-16 |
 | [Log Entries by Level](./practice/sql/log-entries-by-level) | SQL | Easy | 2026-12-16 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-12-16 |
-| [Total User Spend](./practice/sql/total-user-spend) | SQL | Easy | 2026-12-16 |
+| [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-12-16 |
 | [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-12-16 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-12-16 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-16 |
