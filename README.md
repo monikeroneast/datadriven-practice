@@ -138,7 +138,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Already Here](./practice/python/already-here) | Python | Easy | 2026-09-29 |
 | [The Original Keeper](./practice/python/the-original-keeper) | Python | Easy | 2026-09-29 |
 | [Dead Ringers](./practice/python/dead-ringers) | Python | Easy | 2026-09-29 |
-| [Row Aggregates](./practice/python/row-aggregates) | Python | Medium | 2026-09-29 |
+| [Every Day Counts](./practice/python/every-day-counts) | Python | Medium | 2026-09-29 |
 | [Nothing to Declare](./practice/python/nothing-to-declare) | Python | Medium | 2026-09-29 |
 | [Never Walk Alone](./practice/python/never-walk-alone) | Python | Medium | 2026-09-29 |
 | [Saving From Scratch](./practice/python/saving-from-scratch) | Python | Easy | 2026-09-29 |
