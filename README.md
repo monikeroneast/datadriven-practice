@@ -90,7 +90,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-12-16 |
 | [The Spending Floor](./practice/sql/the-spending-floor) | SQL | Easy | 2026-12-16 |
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-12-16 |
-| [View Count Per Page](./practice/sql/view-count-per-page) | SQL | Easy | 2026-12-16 |
+| [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-16 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-12-16 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-16 |
 | [Product Ratings vs Sales](./practice/sql/product-ratings-vs-sales) | SQL | Easy | 2026-12-16 |
