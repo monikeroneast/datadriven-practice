@@ -70,7 +70,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-12-19 |
 | [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-12-19 |
 | [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-12-19 |
-| [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-12-19 |
+| [Before the Maintenance Window](./practice/sql/before-the-maintenance-window) | SQL | Easy | 2026-12-19 |
 | [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-12-19 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-12-19 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-12-19 |
