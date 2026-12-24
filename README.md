@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-12-19 |
 | [Old Enough to Question](./practice/sql/old-enough-to-question) | SQL | Easy | 2026-12-19 |
 | [The Elite](./practice/sql/the-elite) | SQL | Easy | 2026-12-19 |
-| [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-12-19 |
+| [Paying for Attention](./practice/sql/paying-for-attention) | SQL | Easy | 2026-12-19 |
 | [Roll Call](./practice/sql/roll-call) | SQL | Easy | 2026-12-19 |
 | [Busy Enough](./practice/sql/busy-enough) | SQL | Easy | 2026-12-19 |
 | [Faint Pulse](./practice/sql/faint-pulse) | SQL | Easy | 2026-12-19 |
