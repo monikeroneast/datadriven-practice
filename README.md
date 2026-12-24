@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Can't Stay Away](./practice/spark/can-t-stay-away) | Spark | Medium | 2026-12-24 |
 | [Faces in the Crowd](./practice/python/faces-in-the-crowd) | Python | Medium | 2026-12-23 |
 | [Heavy Hitters](./practice/sql/heavy-hitters) | SQL | Easy | 2026-12-20 |
 | [The Learning Years](./practice/spark/the-learning-years) | Spark | Easy | 2026-12-20 |
