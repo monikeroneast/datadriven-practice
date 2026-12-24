@@ -158,7 +158,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-09-02 |
 | [Refused Entry](./practice/python/refused-entry) | Python | Easy | 2026-09-02 |
 | [The Whole Wish List](./practice/python/the-whole-wish-list) | Python | Medium | 2026-09-02 |
-| [The Fallback Layer](./practice/python/the-fallback-layer) | Python | Medium | 2026-09-02 |
+| [The Blanks You Left](./practice/python/the-blanks-you-left) | Python | Medium | 2026-09-02 |
 | [Page Not Found](./practice/sql/page-not-found) | SQL | Easy | 2026-09-02 |
 | [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-09-02 |
 | [Ship It or Skip It](./practice/sql/ship-it-or-skip-it) | SQL | Easy | 2026-09-02 |
