@@ -75,7 +75,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-12-19 |
 | [Average GPU Node CPU Usage](./practice/sql/average-gpu-node-cpu-usage) | SQL | Easy | 2026-12-19 |
 | [Publish and Be Judged](./practice/sql/publish-and-be-judged) | SQL | Easy | 2026-12-19 |
-| [Total Compute Cloud Cost](./practice/sql/total-compute-cloud-cost) | SQL | Easy | 2026-12-19 |
+| [Rented by the Hour](./practice/sql/rented-by-the-hour) | SQL | Easy | 2026-12-19 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-12-19 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-19 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-19 |
