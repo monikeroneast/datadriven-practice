@@ -111,7 +111,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-12-14 |
 | [Hours of Excess](./practice/python/hours-of-excess) | Python | Easy | 2026-12-14 |
 | [Corner to Corner](./practice/python/corner-to-corner) | Python | Easy | 2026-12-14 |
-| [Heavy Namespaces](./practice/spark/heavy-namespaces) | Spark | Easy | 2026-10-29 |
+| [Pods in Distress](./practice/spark/pods-in-distress) | Spark | Easy | 2026-10-29 |
 | [Also Known As](./practice/spark/also-known-as) | Spark | Easy | 2026-10-29 |
 | [Making the Menu](./practice/spark/making-the-menu) | Spark | Easy | 2026-10-29 |
 | [Pilot Season](./practice/spark/pilot-season) | Spark | Easy | 2026-10-29 |
