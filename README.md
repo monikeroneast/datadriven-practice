@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Famous Last Errors](./practice/sql/famous-last-errors) | SQL | Easy | 2026-12-20 |
 | [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-12-20 |
 | [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-12-20 |
-| [Transaction Overview](./practice/sql/transaction-overview) | SQL | Easy | 2026-12-20 |
+| [The Opening Numbers](./practice/sql/the-opening-numbers) | SQL | Easy | 2026-12-20 |
 | [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-12-20 |
 | [Creative Spelling](./practice/sql/creative-spelling) | SQL | Easy | 2026-12-20 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-12-20 |
