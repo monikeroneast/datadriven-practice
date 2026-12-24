@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-12-20 |
 | [Creative Spelling](./practice/sql/creative-spelling) | SQL | Easy | 2026-12-20 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-12-20 |
-| [Threads Excluding User](./practice/sql/threads-excluding-user) | SQL | Easy | 2026-12-20 |
+| [Somebody Wrote Back](./practice/sql/somebody-wrote-back) | SQL | Easy | 2026-12-20 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-12-20 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-12-20 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-12-20 |
