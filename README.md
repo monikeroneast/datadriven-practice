@@ -97,7 +97,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-12-16 |
 | [Q2 Search Volume](./practice/sql/q2-search-volume) | SQL | Easy | 2026-12-16 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-12-16 |
-| [Sessions Per Device Type](./practice/sql/sessions-per-device-type) | SQL | Easy | 2026-12-16 |
+| [Battle of the Screens](./practice/sql/battle-of-the-screens) | SQL | Easy | 2026-12-16 |
 | [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-12-16 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-12-16 |
 | [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-12-16 |
