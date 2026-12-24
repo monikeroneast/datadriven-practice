@@ -98,7 +98,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Room for More](./practice/sql/room-for-more) | SQL | Easy | 2026-12-16 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-12-16 |
 | [Battle of the Screens](./practice/sql/battle-of-the-screens) | SQL | Easy | 2026-12-16 |
-| [Top Product Categories by Sales](./practice/sql/top-product-categories-by-sales) | SQL | Easy | 2026-12-16 |
+| [The Breadwinners](./practice/sql/the-breadwinners) | SQL | Easy | 2026-12-16 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-12-16 |
 | [The Order Line](./practice/sql/the-order-line) | SQL | Easy | 2026-12-16 |
 | [Waiting for Review](./practice/sql/waiting-for-review) | SQL | Easy | 2026-12-16 |
