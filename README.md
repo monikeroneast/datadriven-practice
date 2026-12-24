@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-12-20 |
 | [Working Models](./practice/sql/working-models) | SQL | Easy | 2026-12-20 |
 | [Famous Last Errors](./practice/sql/famous-last-errors) | SQL | Easy | 2026-12-20 |
-| [Low-Engagement Sessions](./practice/sql/low-engagement-sessions) | SQL | Easy | 2026-12-20 |
+| [Leaving So Soon](./practice/sql/leaving-so-soon) | SQL | Easy | 2026-12-20 |
 | [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-12-20 |
 | [The Opening Numbers](./practice/sql/the-opening-numbers) | SQL | Easy | 2026-12-20 |
 | [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-12-20 |
