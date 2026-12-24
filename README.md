@@ -131,7 +131,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Worse Than Nothing](./practice/spark/worse-than-nothing) | Spark | Easy | 2026-10-09 |
 | [The One to Beat](./practice/python/the-one-to-beat) | Python | Medium | 2026-09-29 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-09-29 |
-| [The Bug Spotter](./practice/python/the-bug-spotter) | Python | Easy | 2026-09-29 |
+| [Everything Until Now](./practice/python/everything-until-now) | Python | Easy | 2026-09-29 |
 | [High Water Mark](./practice/python/high-water-mark) | Python | Easy | 2026-09-29 |
 | [Back From the Lab](./practice/python/back-from-the-lab) | Python | Easy | 2026-09-29 |
 | [Opposite Ends](./practice/python/opposite-ends) | Python | Easy | 2026-09-29 |
