@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Average Node Utilization](./practice/spark/average-node-utilization) | Spark | Easy | 2026-12-20 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-20 |
 | [Average Latency by Status](./practice/spark/average-latency-by-status) | Spark | Easy | 2026-12-20 |
-| [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-12-20 |
+| [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-12-20 |
 | [Average Build Duration by Repo](./practice/spark/average-build-duration-by-repo) | Spark | Easy | 2026-12-20 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-12-20 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-12-20 |
