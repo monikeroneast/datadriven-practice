@@ -69,7 +69,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Mid-CPU Nodes](./practice/sql/mid-cpu-nodes) | SQL | Easy | 2026-12-19 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-12-19 |
 | [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-12-19 |
-| [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-12-19 |
+| [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-12-19 |
 | [Nodes in Target Regions](./practice/sql/nodes-in-target-regions) | SQL | Easy | 2026-12-19 |
 | [Timeout Status Records](./practice/sql/timeout-status-records) | SQL | Easy | 2026-12-19 |
 | [Low Severity DQ Checks](./practice/sql/low-severity-dq-checks) | SQL | Easy | 2026-12-19 |
