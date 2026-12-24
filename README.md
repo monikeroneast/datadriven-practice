@@ -106,7 +106,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-12-16 |
 | [A Lifetime of Shopping](./practice/sql/a-lifetime-of-shopping) | SQL | Easy | 2026-12-16 |
 | [Passing for a Number](./practice/python/passing-for-a-number) | Python | Easy | 2026-12-14 |
-| [The Character Clans](./practice/python/the-character-clans) | Python | Easy | 2026-12-14 |
+| [Mistaken Identities](./practice/python/mistaken-identities) | Python | Easy | 2026-12-14 |
 | [Members Only](./practice/python/members-only) | Python | Easy | 2026-12-14 |
 | [Half the Work](./practice/python/half-the-work) | Python | Easy | 2026-12-14 |
 | [Hours of Excess](./practice/python/hours-of-excess) | Python | Easy | 2026-12-14 |
