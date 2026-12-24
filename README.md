@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-20 |
 | [The Price of Attention](./practice/spark/the-price-of-attention) | Spark | Easy | 2026-12-20 |
 | [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-20 |
-| [Average Node Utilization](./practice/spark/average-node-utilization) | Spark | Easy | 2026-12-20 |
+| [Worlds Apart](./practice/spark/worlds-apart) | Spark | Easy | 2026-12-20 |
 | [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-12-20 |
 | [Bad News Travels Slow](./practice/spark/bad-news-travels-slow) | Spark | Easy | 2026-12-20 |
 | [Bad News Travels Slow](./practice/sql/bad-news-travels-slow) | SQL | Easy | 2026-12-20 |
