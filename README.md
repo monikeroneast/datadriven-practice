@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-12-20 |
 | [Last Seen](./practice/spark/last-seen) | Spark | Easy | 2026-12-20 |
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-12-20 |
-| [Highest Latency Endpoints](./practice/spark/highest-latency-endpoints) | Spark | Easy | 2026-12-20 |
+| [Dead Slow](./practice/spark/dead-slow) | Spark | Easy | 2026-12-20 |
 | [Highest Latency Endpoints](./practice/sql/highest-latency-endpoints) | SQL | Easy | 2026-12-20 |
 | [Split Decision](./practice/spark/split-decision) | Spark | Easy | 2026-12-20 |
 | [Split Decision](./practice/sql/split-decision) | SQL | Easy | 2026-12-20 |
