@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Last Seen](./practice/sql/last-seen) | SQL | Easy | 2026-12-20 |
 | [Highest Latency Endpoints](./practice/spark/highest-latency-endpoints) | Spark | Easy | 2026-12-20 |
 | [Highest Latency Endpoints](./practice/sql/highest-latency-endpoints) | SQL | Easy | 2026-12-20 |
-| [Higher Performing Variant](./practice/spark/higher-performing-variant) | Spark | Easy | 2026-12-20 |
+| [Split Decision](./practice/spark/split-decision) | Spark | Easy | 2026-12-20 |
 | [Split Decision](./practice/sql/split-decision) | SQL | Easy | 2026-12-20 |
 | [First Build per Repository](./practice/spark/first-build-per-repository) | Spark | Easy | 2026-12-20 |
 | [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-12-20 |
