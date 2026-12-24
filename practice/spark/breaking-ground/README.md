@@ -1,8 +1,8 @@
-# First Build per Repository
+# Breaking Ground
 
-*Every repo had a first build.*
+*Every repo remembers its first build*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/first_build_per_repository)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/breaking_ground)
 
 ## How it went
 
