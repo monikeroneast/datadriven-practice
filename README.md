@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Prolific Few](./practice/spark/the-prolific-few) | Spark | Medium | 2026-12-25 |
 | [Past the Red Line](./practice/spark/past-the-red-line) | Spark | Medium | 2026-12-25 |
 | [The Loyalty Test](./practice/spark/the-loyalty-test) | Spark | Medium | 2026-12-25 |
 | [Can't Stay Away](./practice/spark/can-t-stay-away) | Spark | Medium | 2026-12-24 |
