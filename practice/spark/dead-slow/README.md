@@ -1,6 +1,6 @@
 # Dead Slow
 
-*Engineers lose sleep over three endpoints*
+*Engineers lose sleep over 3 endpoints*
 
 [Spark · Easy · on DataDriven](https://datadriven.io/problems/dead_slow)
 
