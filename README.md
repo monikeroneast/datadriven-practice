@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Shop Window](./practice/spark/the-shop-window) | Spark | Medium | 2026-12-25 |
 | [Back Again](./practice/spark/back-again) | Spark | Medium | 2026-12-25 |
 | [Status Symbols](./practice/spark/status-symbols) | Spark | Medium | 2026-12-25 |
 | [Unclaimed Territory](./practice/spark/unclaimed-territory) | Spark | Medium | 2026-12-25 |
