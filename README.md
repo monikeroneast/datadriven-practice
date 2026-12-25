@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Voracious Few](./practice/spark/the-voracious-few) | Spark | Medium | 2026-12-25 |
 | [Moving the Merchandise](./practice/spark/moving-the-merchandise) | Spark | Medium | 2026-12-25 |
 | [The Shop Window](./practice/spark/the-shop-window) | Spark | Medium | 2026-12-25 |
 | [Back Again](./practice/spark/back-again) | Spark | Medium | 2026-12-25 |
