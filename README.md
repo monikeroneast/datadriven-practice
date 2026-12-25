@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where the Talking Stops](./practice/spark/where-the-talking-stops) | Spark | Medium | 2026-12-25 |
 | [The Same Few Hands](./practice/spark/the-same-few-hands) | Spark | Medium | 2026-12-25 |
 | [Double Vision](./practice/spark/double-vision) | Spark | Medium | 2026-12-25 |
 | [Double Take](./practice/spark/double-take) | Spark | Medium | 2026-12-25 |
