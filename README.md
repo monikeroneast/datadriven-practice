@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [First Day of Class](./practice/spark/first-day-of-class) | Spark | Medium | 2026-12-25 |
 | [Too Popular to Touch](./practice/spark/too-popular-to-touch) | Spark | Medium | 2026-12-25 |
 | [The Ones Who Stay](./practice/spark/the-ones-who-stay) | Spark | Medium | 2026-12-25 |
 | [Here Today](./practice/spark/here-today) | Spark | Medium | 2026-12-25 |
