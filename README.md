@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Room of Their Own](./practice/spark/room-of-their-own) | Spark | Medium | 2026-12-25 |
 | [The Mood at Work](./practice/spark/the-mood-at-work) | Spark | Medium | 2026-12-25 |
 | [First Day of Class](./practice/spark/first-day-of-class) | Spark | Medium | 2026-12-25 |
 | [Too Popular to Touch](./practice/spark/too-popular-to-touch) | Spark | Medium | 2026-12-25 |
