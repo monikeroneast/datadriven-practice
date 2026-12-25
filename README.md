@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Status Symbols](./practice/spark/status-symbols) | Spark | Medium | 2026-12-25 |
 | [Unclaimed Territory](./practice/spark/unclaimed-territory) | Spark | Medium | 2026-12-25 |
 | [The Same Aisle](./practice/spark/the-same-aisle) | Spark | Medium | 2026-12-25 |
 | [Room of Their Own](./practice/spark/room-of-their-own) | Spark | Medium | 2026-12-25 |
