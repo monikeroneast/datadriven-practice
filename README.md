@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Past Its Prime](./practice/spark/past-its-prime) | Spark | Medium | 2026-12-26 |
 | [Honeymoon Phase](./practice/spark/honeymoon-phase) | Spark | Medium | 2026-12-26 |
 | [Heavy Traffic](./practice/spark/heavy-traffic) | Spark | Medium | 2026-12-26 |
 | [Above the Fold](./practice/spark/above-the-fold) | Spark | Medium | 2026-12-26 |
