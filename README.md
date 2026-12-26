@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Still Breathing](./practice/spark/still-breathing) | Spark | Medium | 2026-12-26 |
 | [Seen Too Much](./practice/spark/seen-too-much) | Spark | Medium | 2026-12-26 |
 | [Presence vs. Participation](./practice/spark/presence-vs-participation) | Spark | Medium | 2026-12-26 |
 | [Past Its Prime](./practice/spark/past-its-prime) | Spark | Medium | 2026-12-26 |
