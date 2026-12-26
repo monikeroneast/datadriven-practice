@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Always in June](./practice/spark/always-in-june) | Spark | Medium | 2026-12-26 |
 | [When They Opened](./practice/spark/when-they-opened) | Spark | Medium | 2026-12-26 |
 | [The Year in People](./practice/spark/the-year-in-people) | Spark | Medium | 2026-12-26 |
 | [The Weekend Shift](./practice/spark/the-weekend-shift) | Spark | Medium | 2026-12-26 |
