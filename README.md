@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Personal Worst](./practice/spark/personal-worst) | Spark | Medium | 2026-12-26 |
 | [Missing Persons](./practice/spark/missing-persons) | Spark | Medium | 2026-12-26 |
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-12-26 |
 | [Fame at the Register](./practice/spark/fame-at-the-register) | Spark | Medium | 2026-12-26 |
