@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Heavy Traffic](./practice/spark/heavy-traffic) | Spark | Medium | 2026-12-26 |
 | [Above the Fold](./practice/spark/above-the-fold) | Spark | Medium | 2026-12-26 |
 | [The Voracious Few](./practice/spark/the-voracious-few) | Spark | Medium | 2026-12-25 |
 | [Moving the Merchandise](./practice/spark/moving-the-merchandise) | Spark | Medium | 2026-12-25 |
