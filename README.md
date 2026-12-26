@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Ones That Woke Us](./practice/spark/the-ones-that-woke-us) | Spark | Medium | 2026-12-26 |
 | [Personal Worst](./practice/spark/personal-worst) | Spark | Medium | 2026-12-26 |
 | [Missing Persons](./practice/spark/missing-persons) | Spark | Medium | 2026-12-26 |
 | [Gone in Seconds](./practice/spark/gone-in-seconds) | Spark | Medium | 2026-12-26 |
