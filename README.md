@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Year in People](./practice/spark/the-year-in-people) | Spark | Medium | 2026-12-26 |
 | [The Weekend Shift](./practice/spark/the-weekend-shift) | Spark | Medium | 2026-12-26 |
 | [The Far Ends](./practice/spark/the-far-ends) | Spark | Medium | 2026-12-26 |
 | [Still Breathing](./practice/spark/still-breathing) | Spark | Medium | 2026-12-26 |
