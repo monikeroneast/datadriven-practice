@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Biggest Cloud in the Sky](./practice/spark/biggest-cloud-in-the-sky) | Spark | Medium | 2026-12-27 |
 | [North of the Line](./practice/spark/north-of-the-line) | Spark | Medium | 2026-12-27 |
 | [Flags of Our Own](./practice/spark/flags-of-our-own) | Spark | Medium | 2026-12-27 |
 | [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-12-27 |
