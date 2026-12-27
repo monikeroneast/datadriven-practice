@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-12-27 |
 | [Top of the Line](./practice/sql/top-of-the-line) | SQL | Medium | 2026-12-27 |
 | [Top of the Line](./practice/spark/top-of-the-line) | Spark | Medium | 2026-12-27 |
 | [When the Alarm Sounds](./practice/spark/when-the-alarm-sounds) | Spark | Medium | 2026-12-27 |
