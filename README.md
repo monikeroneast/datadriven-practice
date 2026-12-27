@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [When the Alarm Sounds](./practice/spark/when-the-alarm-sounds) | Spark | Medium | 2026-12-27 |
 | [Taking Its Sweet Time](./practice/spark/taking-its-sweet-time) | Spark | Medium | 2026-12-27 |
 | [Still on the Shelf](./practice/spark/still-on-the-shelf) | Spark | Medium | 2026-12-27 |
 | [Biggest Cloud in the Sky](./practice/spark/biggest-cloud-in-the-sky) | Spark | Medium | 2026-12-27 |
