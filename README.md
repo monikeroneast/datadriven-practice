@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Slow to Answer](./practice/spark/slow-to-answer) | Spark | Medium | 2026-12-27 |
 | [Money in Motion](./practice/sql/money-in-motion) | SQL | Medium | 2026-12-27 |
 | [Money in Motion](./practice/spark/money-in-motion) | Spark | Medium | 2026-12-27 |
 | [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-12-27 |
