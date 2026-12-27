@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Good Enough to Ship](./practice/spark/good-enough-to-ship) | Spark | Medium | 2026-12-27 |
 | [After the Deploy](./practice/spark/after-the-deploy) | Spark | Medium | 2026-12-27 |
 | [Model Students](./practice/spark/model-students) | Spark | Medium | 2026-12-27 |
 | [Slim Pickings](./practice/spark/slim-pickings) | Spark | Medium | 2026-12-27 |
