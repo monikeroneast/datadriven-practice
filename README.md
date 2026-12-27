@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Path Not Taken](./practice/sql/the-path-not-taken) | SQL | Medium | 2026-12-27 |
 | [The Path Not Taken](./practice/spark/the-path-not-taken) | Spark | Medium | 2026-12-27 |
 | [One Sitting](./practice/spark/one-sitting) | Spark | Medium | 2026-12-27 |
 | [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-12-27 |
