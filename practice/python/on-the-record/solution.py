@@ -1,12 +1,13 @@
 def parse_log(line):
   
-  level, timestamp, message = line.split(" ", 2)
+  result = {}
+  keys = ("level", "timestamp", "message")
   
-  return {
-    "level": level,
-    "timestamp": timestamp,
-    "message": message
-  }
-
+  words = line.split(" ", 2)
+  
+  for key, value in zip(keys, words):
+    result[key] = value
+    
+  return result
 
   
