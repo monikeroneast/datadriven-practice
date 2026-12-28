@@ -1,12 +1,16 @@
 def parse_log(line):
   
   result = {}
-  keys = ("level", "timestamp", "message")
   
-  words = line.split(" ", 2)
-  
-  for key, value in zip(keys, words):
-    result[key] = value
+  for word in line.split(" ", 2):
+    if "level" not in result:
+      result["level"] = word
+      
+    elif "timestamp" not in result:
+      result["timestamp"] = word
+      
+    else:
+      result["message"] = word
     
   return result
 
