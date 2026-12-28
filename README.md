@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Nothing Short of Perfect](./practice/python/nothing-short-of-perfect) | Python | Medium | 2026-12-28 |
 | [The Weight of Letters](./practice/python/the-weight-of-letters) | Python | Medium | 2026-12-28 |
 | [Below Zero](./practice/python/below-zero) | Python | Medium | 2026-12-28 |
 | [Gathering Clouds](./practice/spark/gathering-clouds) | Spark | Medium | 2026-12-27 |
