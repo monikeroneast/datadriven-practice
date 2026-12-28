@@ -60,7 +60,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [Back Again](./practice/spark/back-again) | Spark | Medium | 2026-12-25 |
 | [Status Symbols](./practice/spark/status-symbols) | Spark | Medium | 2026-12-25 |
 | [Unclaimed Territory](./practice/spark/unclaimed-territory) | Spark | Medium | 2026-12-25 |
-| [The Same Aisle](./practice/spark/the-same-aisle) | Spark | Medium | 2026-12-25 |
+| [The Same Aisle](./practice/spark/the-same-aisle) | Spark | Easy | 2026-12-25 |
 | [Room of Their Own](./practice/spark/room-of-their-own) | Spark | Medium | 2026-12-25 |
 | [The Mood at Work](./practice/spark/the-mood-at-work) | Spark | Medium | 2026-12-25 |
 | [First Day of Class](./practice/spark/first-day-of-class) | Spark | Medium | 2026-12-25 |
