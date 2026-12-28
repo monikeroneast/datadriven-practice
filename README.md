@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Return to Sender](./practice/python/return-to-sender) | Python | Medium | 2026-12-28 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-12-28 |
 | [On the Record](./practice/python/on-the-record) | Python | Medium | 2026-12-28 |
 | [A Turn Too Soon](./practice/python/a-turn-too-soon) | Python | Medium | 2026-12-28 |
