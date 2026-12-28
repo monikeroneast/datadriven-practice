@@ -121,7 +121,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-19 |
 | [The First Half](./practice/sql/the-first-half) | SQL | Easy | 2026-12-19 |
 | [Before They Go](./practice/sql/before-they-go) | SQL | Easy | 2026-12-19 |
-| [Signs of Life](./practice/sql/signs-of-life) | SQL | Easy | 2026-12-19 |
+| [Signs of Life](./practice/sql/signs-of-life) | SQL | Medium | 2026-12-19 |
 | [Suspiciously Light](./practice/sql/suspiciously-light) | SQL | Easy | 2026-12-19 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-12-19 |
 | [Going Long](./practice/sql/going-long) | SQL | Easy | 2026-12-19 |
