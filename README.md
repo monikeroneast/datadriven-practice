@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Buried in the Order](./practice/python/buried-in-the-order) | Python | Medium | 2026-12-29 |
 | [Wall Street Mood Swings](./practice/python/wall-street-mood-swings) | Python | Medium | 2026-12-29 |
 | [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-12-29 |
 | [No Such Address](./practice/python/no-such-address) | Python | Medium | 2026-12-29 |
