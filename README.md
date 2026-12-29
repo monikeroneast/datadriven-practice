@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Long Version](./practice/python/the-long-version) | Python | Medium | 2026-12-29 |
 | [Double Cross](./practice/python/double-cross) | Python | Medium | 2026-12-29 |
 | [Back to Our Roots](./practice/python/back-to-our-roots) | Python | Medium | 2026-12-29 |
 | [Buried in the Order](./practice/python/buried-in-the-order) | Python | Medium | 2026-12-29 |
