@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Read Both Ways](./practice/python/read-both-ways) | Python | Medium | 2026-12-29 |
 | [No Such Address](./practice/python/no-such-address) | Python | Medium | 2026-12-29 |
 | [The Lowest Order](./practice/python/the-lowest-order) | Python | Medium | 2026-12-29 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-12-29 |
