@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Lowest Order](./practice/python/the-lowest-order) | Python | Medium | 2026-12-29 |
 | [The Mirror Words](./practice/python/the-mirror-words) | Python | Medium | 2026-12-29 |
 | [Return to Sender](./practice/python/return-to-sender) | Python | Medium | 2026-12-28 |
 | [Hidden Depths](./practice/python/hidden-depths) | Python | Medium | 2026-12-28 |
