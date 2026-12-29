@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Wide View](./practice/python/the-wide-view) | Python | Medium | 2026-12-29 |
 | [The Password Forge](./practice/python/the-password-forge) | Python | Medium | 2026-12-29 |
 | [The Long Version](./practice/python/the-long-version) | Python | Medium | 2026-12-29 |
 | [Double Cross](./practice/python/double-cross) | Python | Medium | 2026-12-29 |
