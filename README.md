@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Sum of Us](./practice/python/the-sum-of-us) | Python | Medium | 2026-12-30 |
 | [The Secret Twins](./practice/python/the-secret-twins) | Python | Medium | 2026-12-30 |
 | [Every Last Character](./practice/python/every-last-character) | Python | Medium | 2026-12-30 |
 | [Flexible Principles](./practice/python/flexible-principles) | Python | Medium | 2026-12-30 |
