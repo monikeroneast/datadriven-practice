@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Standing Fleet](./practice/sql/the-standing-fleet) | SQL | Medium | 2026-12-30 |
 | [The Loudest Signals](./practice/sql/the-loudest-signals) | SQL | Medium | 2026-12-30 |
 | [The Loudest Caller](./practice/sql/the-loudest-caller) | SQL | Medium | 2026-12-30 |
 | [The Well-Defended Borders](./practice/sql/the-well-defended-borders) | SQL | Medium | 2026-12-30 |
