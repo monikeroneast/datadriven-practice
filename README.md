@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-12-30 |
 | [The Same Stranger](./practice/sql/the-same-stranger) | SQL | Medium | 2026-12-30 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-12-30 |
 | [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-12-30 |
