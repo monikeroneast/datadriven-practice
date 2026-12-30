@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Every Last Character](./practice/python/every-last-character) | Python | Medium | 2026-12-30 |
 | [Flexible Principles](./practice/python/flexible-principles) | Python | Medium | 2026-12-30 |
 | [The Generous Ones](./practice/python/the-generous-ones) | Python | Medium | 2026-12-30 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-12-30 |
