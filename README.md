@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Equal Partners](./practice/python/equal-partners) | Python | Medium | 2026-12-30 |
 | [A Familiar Opening](./practice/python/a-familiar-opening) | Python | Medium | 2026-12-30 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-12-30 |
 | [Where They Part](./practice/python/where-they-part) | Python | Medium | 2026-12-30 |
