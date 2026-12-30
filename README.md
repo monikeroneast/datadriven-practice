@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Carousel](./practice/python/the-carousel) | Python | Medium | 2026-12-30 |
 | [Everything That Repeats](./practice/python/everything-that-repeats) | Python | Medium | 2026-12-30 |
 | [Equal Partners](./practice/python/equal-partners) | Python | Medium | 2026-12-30 |
 | [A Familiar Opening](./practice/python/a-familiar-opening) | Python | Medium | 2026-12-30 |
