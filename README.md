@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Well-Defended Borders](./practice/sql/the-well-defended-borders) | SQL | Medium | 2026-12-30 |
 | [The Missing Middle](./practice/sql/the-missing-middle) | SQL | Medium | 2026-12-30 |
 | [The Sum of Us](./practice/python/the-sum-of-us) | Python | Medium | 2026-12-30 |
 | [The Secret Twins](./practice/python/the-secret-twins) | Python | Medium | 2026-12-30 |
