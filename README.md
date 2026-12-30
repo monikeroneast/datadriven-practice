@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Sixty Minutes of Fame](./practice/sql/sixty-minutes-of-fame) | SQL | Medium | 2026-12-30 |
 | [The Perennials](./practice/sql/the-perennials) | SQL | Medium | 2026-12-30 |
 | [Prime Real Estate](./practice/sql/prime-real-estate) | SQL | Medium | 2026-12-30 |
 | [Paid Attention](./practice/sql/paid-attention) | SQL | Medium | 2026-12-30 |
