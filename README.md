@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Opening Line](./practice/python/the-opening-line) | Python | Medium | 2026-12-30 |
 | [The One-Way Street](./practice/python/the-one-way-street) | Python | Medium | 2026-12-30 |
 | [The Carousel](./practice/python/the-carousel) | Python | Medium | 2026-12-30 |
 | [Everything That Repeats](./practice/python/everything-that-repeats) | Python | Medium | 2026-12-30 |
