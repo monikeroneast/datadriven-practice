@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Lost Between Pages](./practice/sql/lost-between-pages) | SQL | Medium | 2026-12-31 |
 | [In No Particular Hurry](./practice/sql/in-no-particular-hurry) | SQL | Medium | 2026-12-31 |
 | [Home Screen Advantage](./practice/sql/home-screen-advantage) | SQL | Medium | 2026-12-31 |
 | [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Medium | 2026-12-31 |
