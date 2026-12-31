@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-12-31 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-12-31 |
 | [The Price of Good Taste](./practice/sql/the-price-of-good-taste) | SQL | Medium | 2026-12-31 |
 | [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-12-31 |
