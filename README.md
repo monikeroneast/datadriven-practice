@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Vital Signs](./practice/sql/the-vital-signs) | SQL | Medium | 2026-12-31 |
 | [This Year's Class](./practice/sql/this-year-s-class) | SQL | Medium | 2026-12-31 |
 | [Lost Between Pages](./practice/sql/lost-between-pages) | SQL | Medium | 2026-12-31 |
 | [In No Particular Hurry](./practice/sql/in-no-particular-hurry) | SQL | Medium | 2026-12-31 |
