@@ -1,0 +1,18 @@
+# Everybody Wants a Bigger Screen
+
+*Keyboard people would rather be heard*
+
+[SQL · Medium · on DataDriven](https://datadriven.io/problems/everybody_wants_a_bigger_screen)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-31 |
+| Accepted | on the first submission |
+| Time | 22 min |
+| Hints | none |
+| Query complexity | O(n), optimal |
+| Concepts | Counting, Grouping, Pattern Matching, Case Conversion, Query Basics, Filtering |
+
+The accepted solution is in [`solution.sql`](./solution.sql).
