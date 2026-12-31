@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Home Screen Advantage](./practice/sql/home-screen-advantage) | SQL | Medium | 2026-12-31 |
 | [Did Anyone Actually Read It?](./practice/sql/did-anyone-actually-read-it) | SQL | Medium | 2026-12-31 |
 | [Full Funnel](./practice/sql/full-funnel) | SQL | Medium | 2026-12-30 |
 | [The Same Stranger](./practice/sql/the-same-stranger) | SQL | Medium | 2026-12-30 |
