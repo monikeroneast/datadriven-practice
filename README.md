@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Between the Cameras](./practice/data_modeling/between-the-cameras) | Data Modeling | Easy | 2026-12-31 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-12-31 |
 | [Live in Name Only](./practice/sql/live-in-name-only) | SQL | Medium | 2026-12-31 |
 | [Shipped to Prod](./practice/sql/shipped-to-prod) | SQL | Medium | 2026-12-31 |

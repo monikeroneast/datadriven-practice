@@ -1,0 +1,92 @@
+{
+  "tables": [
+    {
+      "name": "dim_sections",
+      "columns": [
+        {
+          "name": "section_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "section_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "section_distance",
+          "type": "DECIMAL"
+        }
+      ]
+    },
+    {
+      "name": "dim_vehicles",
+      "columns": [
+        {
+          "name": "vehicle_id",
+          "type": "INT",
+          "key": "pk"
+        },
+        {
+          "name": "vehicle_number",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "name": "fact_crossings",
+      "columns": [
+        {
+          "name": "crossing_id",
+          "type": "BIGINT",
+          "key": "pk"
+        },
+        {
+          "name": "section_id",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "vehicle_id",
+          "type": "INT",
+          "key": "fk"
+        },
+        {
+          "name": "entry_time",
+          "type": "TIMESTAMP"
+        },
+        {
+          "name": "exit_time",
+          "type": "TIMESTAMP"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "from": {
+        "table": "fact_crossings",
+        "column": "vehicle_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_vehicles",
+        "column": "vehicle_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    },
+    {
+      "from": {
+        "table": "fact_crossings",
+        "column": "section_id",
+        "cardinality": "oneOrMany"
+      },
+      "to": {
+        "table": "dim_sections",
+        "column": "section_id",
+        "cardinality": "exactlyOne"
+      },
+      "foreign_key": true
+    }
+  ]
+}
