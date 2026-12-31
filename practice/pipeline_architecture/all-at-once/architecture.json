@@ -1,0 +1,134 @@
+{
+  "components": [
+    {
+      "id": "s_1798735708383_0",
+      "name": "MongoDB",
+      "type": "source",
+      "tags": [
+        {
+          "tag": "Delivery",
+          "values": [
+            "at least once",
+            "dedup on key"
+          ]
+        }
+      ],
+      "position": {
+        "x": 94,
+        "y": 97
+      }
+    },
+    {
+      "id": "s_1798735726684_1",
+      "name": "Staging Area - Raw Data",
+      "type": "storage",
+      "tags": [
+        {
+          "tag": "Load strategy",
+          "values": [
+            "apply CDC"
+          ]
+        },
+        {
+          "tag": "Freshness",
+          "values": [
+            "within 24 h"
+          ]
+        }
+      ],
+      "position": {
+        "x": 98,
+        "y": 97
+      }
+    },
+    {
+      "id": "s_1798735757027_2",
+      "name": "dbt",
+      "type": "transform",
+      "tags": [
+        {
+          "tag": "Schedule",
+          "values": [
+            "on event"
+          ]
+        }
+      ],
+      "position": {
+        "x": 102,
+        "y": 95
+      }
+    },
+    {
+      "id": "s_1798735767725_3",
+      "name": "Redshift",
+      "type": "storage",
+      "tags": [
+        {
+          "tag": "Load strategy",
+          "values": [
+            "merge (upsert)"
+          ]
+        }
+      ],
+      "position": {
+        "x": 102,
+        "y": 99
+      }
+    },
+    {
+      "id": "s_1798735796323_4",
+      "name": "Schema Check, Rows Count",
+      "type": "quality_gate",
+      "tags": [
+        {
+          "tag": "Data quality",
+          "values": [
+            "schema",
+            "completeness"
+          ]
+        }
+      ],
+      "position": {
+        "x": 107,
+        "y": 95
+      }
+    },
+    {
+      "id": "s_1798735903693_5",
+      "name": "BI",
+      "type": "consumer",
+      "position": {
+        "x": 107,
+        "y": 99
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "s_1798735708383_0",
+      "to": "s_1798735726684_1",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798735726684_1",
+      "to": "s_1798735757027_2",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798735757027_2",
+      "to": "s_1798735796323_4",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798735796323_4",
+      "to": "s_1798735767725_3",
+      "type": "data_flow"
+    },
+    {
+      "from": "s_1798735767725_3",
+      "to": "s_1798735903693_5",
+      "type": "data_flow"
+    }
+  ],
+  "zones": []
+}
