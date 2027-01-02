@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Runt of the Pile](./practice/python/runt-of-the-pile) | Python | Medium | 2027-01-02 |
 | [Small Ones First](./practice/python/small-ones-first) | Python | Medium | 2027-01-02 |
 | [Face Value](./practice/python/face-value) | Python | Medium | 2027-01-02 |
 | [All at Once](./practice/pipeline_architecture/all-at-once) | Pipeline Architecture | Easy | 2026-12-31 |
