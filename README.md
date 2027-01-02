@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/monikr_on_east), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Face Value](./practice/python/face-value) | Python | Medium | 2027-01-02 |
 | [All at Once](./practice/pipeline_architecture/all-at-once) | Pipeline Architecture | Easy | 2026-12-31 |
 | [Between the Cameras](./practice/data_modeling/between-the-cameras) | Data Modeling | Easy | 2026-12-31 |
 | [Everybody Wants a Bigger Screen](./practice/sql/everybody-wants-a-bigger-screen) | SQL | Medium | 2026-12-31 |
